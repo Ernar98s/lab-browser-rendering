@@ -18,8 +18,8 @@ export default defineConfig({
     rollupOptions: {
       external: [],
     },
-    define: {
-      "process.env.NODE_ENV": JSON.stringify("production")
-    }
   },
+  define: {
+    "process.env.NODE_ENV": JSON.stringify("production")
+  }
 })
